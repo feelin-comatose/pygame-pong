@@ -1,13 +1,13 @@
 {
 	"folders": [
 		{
-			"path": ".."
-		},
-		{
 			"path": "../../pysweeper"
 		},
 		{
 			"path": "../../feelin-comatose"
+		},
+		{
+			"path": "../../pycraft 2"
 		}
 	],
 	"settings": {
